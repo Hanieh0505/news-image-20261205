@@ -26,6 +26,7 @@ def validate_and_copy(src, dest):
         os.makedirs(dest_dir)
     
     shutil.copy2(src, dest)
+    os.chmod(dest, 0o644)
     
     # Verification step: Parse JPEG dimensions from SOF marker
     width, height = 0, 0
@@ -65,4 +66,5 @@ def validate_and_copy(src, dest):
     print(f"Dimensions: {width}x{height}")
 
 if __name__ == "__main__":
-    validate_and_copy('entry.png', '/output/entry.png')
+    BASE = os.path.dirname(os.path.abspath(__file__))
+    validate_and_copy(os.path.join(BASE, 'entry.png'), os.path.join(os.environ.get('MAKEFUN_OUTPUT_DIR', '/output'), 'entry.png'))
