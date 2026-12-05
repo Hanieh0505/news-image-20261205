@@ -1,13 +1,12 @@
 # The World Today: 5 December 2026 in One Image
 
-This entry sums up the world news of Saturday, 5 December 2026, in a single newspaper front page. It covers major headlines including the Papua riots, Gonzalez's pilgrimage, the Tunisia boat sinking, and a new record set by a teen sprinter, alongside various strip stories.
+The front page packs 29 dated stories from 6 continents with 13 illustrated scenes, including the Papua riots, the Hong Kong Choi murder verdict, the Gonzalez-Machado pilgrimage in Venezuela, the Tunisia migrant boat sinking and the teen sprint record.
 
 ## How to Run
 ```bash
 python3 main.py
 ```
 
-## Badges
-[![Bounty](https://img.shields.io/badge/Bounty-news--image--20261205-blue)](https://make.fun/bounty/news-image-20261205)
-[![Make Fun](https://img.shields.io/badge/Make-Fun-orange)](https://make.fun)
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-lightgrey)](https://github.com/Hanieh0505/news-image-20261205)
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/Hanieh0505/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/Hanieh0505/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
